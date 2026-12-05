@@ -1,0 +1,3 @@
+=== RESUME BUILDER MODULE ===
+Template: Standard Campus Placement ATS Format
+Sections: Education, Projects, Internships, Skills
