@@ -30,6 +30,6 @@ GitHub Profile: github.com/aarav-cs
 Coding Rating: 1750
 
 --- Placement Eligibility Status ---
-Eligibility Status: Pending Verification
-Verified By: Unassigned
+Eligibility Status: Eligible (Verified)
+Verified By: Placement Cell Admin
 Target Tier: Tier-1 Software
