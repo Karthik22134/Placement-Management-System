@@ -1,3 +1,5 @@
 === RESUME BUILDER MODULE ===
 Template: Standard Campus Placement ATS Format
 Sections: Education, Projects, Internships, Skills
+Export Formats: PDF, DOCX
+Auto-Sync: Pulls verified CGPA and backlogs from student.txt
