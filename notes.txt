@@ -2,3 +2,4 @@
 - Ensure all feature branches follow feature/<module> naming.
 - Review eligibility rule changes before merging into main.
 - Keep sensitive credentials out of version control.
+- Development branch tracks integration builds prior to main release.
