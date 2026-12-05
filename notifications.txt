@@ -1,0 +1,7 @@
+=== PLACEMENT NOTIFICATIONS MODULE ===
+Channels: Email, SMS, Campus Portal Push
+Events:
+- New Company Drive Published
+- Application Shortlisted
+- Interview Schedule Assigned
+- Final Offer Released
