@@ -1,0 +1,6 @@
+=== PLACEMENT APPLICATION & ELIGIBILITY RULES ===
+Academic Year: 2026-2027
+Minimum CGPA Policy: 7.0
+Maximum Active Backlogs Allowed: 0
+Max Offers Per Student: 2 (1 Core + 1 Dream)
+Application Status Workflow: Draft -> Submitted -> Shortlisted -> Offered
