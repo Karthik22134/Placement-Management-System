@@ -1,6 +1,6 @@
 # College Placement Management System
 
-Project Status: Active Development - Student Profile & Company Job Modules Integrated
+Project Status: Release Candidate v1.0.0-rc1 (Mainline)
 
 A collaborative system for managing student profiles, company job postings, and placement applications.
 
