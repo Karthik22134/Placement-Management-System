@@ -6,3 +6,5 @@ Package (CTC): 14 LPA
 Minimum CGPA Required: 7.5
 Allowed Branches: CSE, IT, ECE
 Application Deadline: 2026-12-20
+Job Location: Bengaluru / Hybrid
+Selection Rounds: 3 (Online Test, Technical, HR)
