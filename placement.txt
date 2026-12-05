@@ -5,4 +5,3 @@ Maximum Active Backlogs Allowed: 0
 Max Offers Per Student: 2 (1 Core + 1 Dream)
 Application Status Workflow: Draft -> Submitted -> Shortlisted -> Offered
 Form Defect Fix: Trim whitespace and validate student roll number format
-Incorrect Rule: Minimum CGPA Policy changed to 11.0 (Invalid)
