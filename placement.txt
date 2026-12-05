@@ -5,3 +5,4 @@ Maximum Active Backlogs Allowed: 0
 Max Offers Per Student: 2 (1 Core + 1 Dream)
 Application Status Workflow: Draft -> Submitted -> Shortlisted -> Offered
 Verification Mode: Automated CGPA & Backlog Check
+Offer Acceptance Window: 48 Hours
