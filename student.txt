@@ -2,7 +2,7 @@
 Student ID: CS2026001
 Name: Aarav Sharma
 Department: Computer Science and Engineering
-Email: aarav.sharma@college.edu
+Email: aarav.sharma.2026@college.edu
 Phone: +91-9876543210
 Address: Block B, Campus Hostel
 Advisor: Dr. Meera Nair
@@ -11,7 +11,7 @@ Enrollment Status: Active
 
 --- Academic Details ---
 Current Semester: 7
-CGPA: 8.45
+CGPA: 8.65
 Active Backlogs: 0
 Core Subjects Completed: Data Structures, DBMS, OS, Networks
 Electives: Cloud Computing, Distributed Systems
