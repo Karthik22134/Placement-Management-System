@@ -1,0 +1,8 @@
+=== COMPANY & JOB POSTING RECORD ===
+Company ID: CMP-101
+Company Name: Apex Cloud Systems
+Role: Software Development Engineer (SDE-1)
+Package (CTC): 14 LPA
+Minimum CGPA Required: 7.5
+Allowed Branches: CSE, IT, ECE
+Application Deadline: 2026-12-20
