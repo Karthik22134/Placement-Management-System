@@ -33,3 +33,7 @@ Coding Rating: 1750
 Eligibility Status: Eligible (Verified)
 Verified By: Placement Cell Admin
 Target Tier: Tier-1 Software
+
+--- Resume & Portfolio ---
+Resume Link: /resumes/CS2026001.pdf
+Portfolio Verified: Yes
