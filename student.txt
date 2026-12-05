@@ -1,0 +1,35 @@
+=== STUDENT PROFILE RECORD ===
+Student ID: CS2026001
+Name: Aarav Sharma
+Department: Computer Science and Engineering
+Email: aarav.sharma@college.edu
+Phone: +91-9876543210
+Address: Block B, Campus Hostel
+Advisor: Dr. Meera Nair
+Batch: 2023-2027
+Enrollment Status: Active
+
+--- Academic Details ---
+Current Semester: 7
+CGPA: 8.45
+Active Backlogs: 0
+Core Subjects Completed: Data Structures, DBMS, OS, Networks
+Electives: Cloud Computing, Distributed Systems
+Attendance Percentage: 94%
+Lab Assessments: Completed
+Seminar Credits: 2
+Minor Specialization: AI Systems
+
+--- Technical Skills ---
+Languages: Python, TypeScript, SQL
+Frameworks: React, Node.js
+Projects: Campus Connect Portal
+Certifications: AWS Cloud Practitioner
+Internship Experience: Summer Intern at CloudScale
+GitHub Profile: github.com/aarav-cs
+Coding Rating: 1750
+
+--- Placement Eligibility Status ---
+Eligibility Status: Pending Verification
+Verified By: Unassigned
+Target Tier: Tier-1 Software
