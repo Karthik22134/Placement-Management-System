@@ -2,3 +2,4 @@
 - Ensure all feature branches follow feature/<module> naming.
 - Review eligibility rule changes before merging into main.
 - Keep sensitive credentials out of version control.
+- Campus placement drive schedule finalized for December 2026.
